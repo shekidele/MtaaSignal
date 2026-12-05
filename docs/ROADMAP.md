@@ -1,0 +1,13 @@
+# Roadmap
+- [x] Public repository, MIT license and project skeleton
+- [x] Offline demo, dashboard and API
+- [x] Modular agents and deterministic risk checks
+- [x] Optional OpenAI-compatible and Ollama adapters
+- [x] Initial automated tests
+- [ ] World Bank, FAOSTAT and FRED source-attributed adapters
+- [ ] CSV import and data-quality checks
+- [ ] SQLite audit log and provenance
+- [ ] Backtesting with fees, slippage and leakage safeguards
+- [ ] Permissioned MCP read-only tools
+- [ ] Regional food-supply monitoring and localization
+- [ ] Production security and privacy review
