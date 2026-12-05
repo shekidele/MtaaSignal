@@ -1,0 +1,2 @@
+# Contributing
+Use Python 3.12+. Install `requirements.txt`; run `pytest -q`. Start API with `uvicorn api.main:app --reload`, dashboard with `streamlit run ui/dashboard.py`. Add tests for changes. Keep calculations deterministic, explain assumptions, never commit secrets or personal financial records, and label demo data as fictional. Live trading and privileged tools require a separate safety review.
